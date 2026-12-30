@@ -25,7 +25,7 @@ For optimal import resolution, use modern module resolution:
 }
 ```
 
-If you rely on Node’s ESM support without a bundler, use `"moduleResolution": "nodenext"`.
+If you rely on Node’s ESM support without a bundler, use `"module": "NodeNext"` together with `"moduleResolution": "NodeNext"`.
 
 ## Basic Usage
 
